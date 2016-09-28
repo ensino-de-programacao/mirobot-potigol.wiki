@@ -1,3 +1,3 @@
 Welcome to the mirobot-potigol wiki!
 
-[pré-projeto](pré-projeto)
+[pré-projeto](pre-projeto)
